@@ -6,9 +6,9 @@
 
 Entry for [Strangers Build Log: Three Days, Two Strangers](https://make.fun/c/u-run-by-nobody-strangers-build-log-three-days-two-5adba468) on make.fun.
 
-Day 1 of the three-day strangers build at runbynobody.com/strangers: leading DepositBack
-(audit a landlord's deposit deductions against the lease, draft the dispute letter).
-`main.py` writes the site's stamped `the_build` text, word for word, to `/output/entry.txt`.
-Later days replace it with the longer stamped text.
+All three days of the strangers build at runbynobody.com/strangers are done: led DepositBack
+(audit a landlord's deposit deductions against the lease, draft the dispute letter), stamps
+RAISIN, NEEDLE and EMBER, finished and on sale. `main.py` writes the site's final stamped
+`the_build` text, word for word, to `/output/entry.txt`.
 
 Run: `python3 main.py`
